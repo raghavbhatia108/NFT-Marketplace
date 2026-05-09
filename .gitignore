@@ -42,3 +42,13 @@ next-env.d.ts
 broadcast/
 .env.local
 .example.request
+
+lib/
+out/
+cache/
+
+foundry-f23/lib/
+foundry-f23/cache/
+foundry-f23/out/
+node_modules/
+.env
